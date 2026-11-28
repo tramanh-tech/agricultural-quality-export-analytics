@@ -1,0 +1,226 @@
+﻿{
+    "annual_export_kpis":  [
+                               {
+                                   "Year":  2019,
+                                   "Total_Export_MT":  6340000,
+                                   "Total_Value_USD":  2787012319.63,
+                                   "Avg_Price_USD_MT":  439.59,
+                                   "YoY_Volume_Pct":  null,
+                                   "YoY_Value_Pct":  null,
+                                   "Paddy_Production_MT":  43490000,
+                                   "Milled_Equivalent_MT":  28268500,
+                                   "Export_Share_of_Milled_Pct":  22.43
+                               },
+                               {
+                                   "Year":  2020,
+                                   "Total_Export_MT":  6250000,
+                                   "Total_Value_USD":  3124221535,
+                                   "Avg_Price_USD_MT":  499.88,
+                                   "YoY_Volume_Pct":  -1.42,
+                                   "YoY_Value_Pct":  12.1,
+                                   "Paddy_Production_MT":  42760000,
+                                   "Milled_Equivalent_MT":  27794000,
+                                   "Export_Share_of_Milled_Pct":  22.49
+                               },
+                               {
+                                   "Year":  2021,
+                                   "Total_Export_MT":  6240000,
+                                   "Total_Value_USD":  3293737858.6,
+                                   "Avg_Price_USD_MT":  527.84,
+                                   "YoY_Volume_Pct":  -0.16,
+                                   "YoY_Value_Pct":  5.43,
+                                   "Paddy_Production_MT":  43850000,
+                                   "Milled_Equivalent_MT":  28502500,
+                                   "Export_Share_of_Milled_Pct":  21.89
+                               },
+                               {
+                                   "Year":  2022,
+                                   "Total_Export_MT":  7130000,
+                                   "Total_Value_USD":  3458654023.02,
+                                   "Avg_Price_USD_MT":  485.08,
+                                   "YoY_Volume_Pct":  14.26,
+                                   "YoY_Value_Pct":  5.01,
+                                   "Paddy_Production_MT":  42960000,
+                                   "Milled_Equivalent_MT":  27924000,
+                                   "Export_Share_of_Milled_Pct":  25.53
+                               },
+                               {
+                                   "Year":  2023,
+                                   "Total_Export_MT":  8130000,
+                                   "Total_Value_USD":  4667902482.3,
+                                   "Avg_Price_USD_MT":  574.16,
+                                   "YoY_Volume_Pct":  14.03,
+                                   "YoY_Value_Pct":  34.96,
+                                   "Paddy_Production_MT":  43700000,
+                                   "Milled_Equivalent_MT":  28405000,
+                                   "Export_Share_of_Milled_Pct":  28.62
+                               },
+                               {
+                                   "Year":  2024,
+                                   "Total_Export_MT":  9030000,
+                                   "Total_Value_USD":  5683142048.3,
+                                   "Avg_Price_USD_MT":  629.36,
+                                   "YoY_Volume_Pct":  11.07,
+                                   "YoY_Value_Pct":  21.75,
+                                   "Paddy_Production_MT":  43500000,
+                                   "Milled_Equivalent_MT":  28275000,
+                                   "Export_Share_of_Milled_Pct":  31.94
+                               }
+                           ],
+    "top_importing_markets":  [
+                                  {
+                                      "Country_Name":  "Philippines",
+                                      "Region":  "Southeast Asia",
+                                      "Total_Export_MT":  16593060,
+                                      "Total_Value_USD":  8700207804.27,
+                                      "Avg_Price_USD_MT":  524.33,
+                                      "Value_Share_Pct":  37.8
+                                  },
+                                  {
+                                      "Country_Name":  "Rest of World",
+                                      "Region":  "Other",
+                                      "Total_Export_MT":  8132450,
+                                      "Total_Value_USD":  4368536320.8,
+                                      "Avg_Price_USD_MT":  537.17,
+                                      "Value_Share_Pct":  18.98
+                                  },
+                                  {
+                                      "Country_Name":  "China",
+                                      "Region":  "East Asia",
+                                      "Total_Export_MT":  4467370,
+                                      "Total_Value_USD":  2382928496.1,
+                                      "Avg_Price_USD_MT":  533.41,
+                                      "Value_Share_Pct":  10.35
+                                  },
+                                  {
+                                      "Country_Name":  "Indonesia",
+                                      "Region":  "Southeast Asia",
+                                      "Total_Export_MT":  2877590,
+                                      "Total_Value_USD":  1660882084.44,
+                                      "Avg_Price_USD_MT":  577.18,
+                                      "Value_Share_Pct":  7.22
+                                  },
+                                  {
+                                      "Country_Name":  "Ghana",
+                                      "Region":  "West Africa",
+                                      "Total_Export_MT":  3009030,
+                                      "Total_Value_USD":  1593822019.22,
+                                      "Avg_Price_USD_MT":  529.68,
+                                      "Value_Share_Pct":  6.93
+                                  },
+                                  {
+                                      "Country_Name":  "Malaysia",
+                                      "Region":  "Southeast Asia",
+                                      "Total_Export_MT":  2869690,
+                                      "Total_Value_USD":  1567811802.34,
+                                      "Avg_Price_USD_MT":  546.33,
+                                      "Value_Share_Pct":  6.81
+                                  },
+                                  {
+                                      "Country_Name":  "Cote d\u0027Ivoire",
+                                      "Region":  "West Africa",
+                                      "Total_Export_MT":  2840520,
+                                      "Total_Value_USD":  1359634686.76,
+                                      "Avg_Price_USD_MT":  478.66,
+                                      "Value_Share_Pct":  5.91
+                                  },
+                                  {
+                                      "Country_Name":  "European Union (Selected)",
+                                      "Region":  "Europe",
+                                      "Total_Export_MT":  655760,
+                                      "Total_Value_USD":  518176363.99,
+                                      "Avg_Price_USD_MT":  790.19,
+                                      "Value_Share_Pct":  2.25
+                                  },
+                                  {
+                                      "Country_Name":  "Singapore",
+                                      "Region":  "Southeast Asia",
+                                      "Total_Export_MT":  819960,
+                                      "Total_Value_USD":  512668183.11,
+                                      "Avg_Price_USD_MT":  625.24,
+                                      "Value_Share_Pct":  2.23
+                                  },
+                                  {
+                                      "Country_Name":  "Senegal",
+                                      "Region":  "West Africa",
+                                      "Total_Export_MT":  854570,
+                                      "Total_Value_USD":  350002505.82,
+                                      "Avg_Price_USD_MT":  409.57,
+                                      "Value_Share_Pct":  1.52
+                                  }
+                              ],
+    "quality_overview":  {
+                             "total_batches":  480,
+                             "pass_batches":  413,
+                             "fail_batches":  67,
+                             "pass_rate_pct":  86.04,
+                             "failure_rate_pct":  13.96,
+                             "avg_moisture_pct":  13.31,
+                             "avg_broken_pct":  14.16,
+                             "is_synthetic_data":  true
+                         },
+    "defect_drivers":  [
+                           {
+                               "Primary_Defect":  "Excess Moisture",
+                               "Failed_Batches":  29
+                           },
+                           {
+                               "Primary_Defect":  "Chalky Kernel Exceeded",
+                               "Failed_Batches":  15
+                           },
+                           {
+                               "Primary_Defect":  "Broken Rate Exceeded",
+                               "Failed_Batches":  11
+                           },
+                           {
+                               "Primary_Defect":  "Foreign Matter Exceeded",
+                               "Failed_Batches":  7
+                           },
+                           {
+                               "Primary_Defect":  "Live Insects Detected",
+                               "Failed_Batches":  5
+                           }
+                       ],
+    "quality_by_product":  [
+                               {
+                                   "Product_Name":  "Fragrant Jasmine Rice (5% Broken)",
+                                   "Total_Batches":  123,
+                                   "Pass_Batches":  102,
+                                   "Pass_Rate_Pct":  82.93,
+                                   "Avg_Moisture_Pct":  13.33,
+                                   "Avg_Broken_Pct":  3.55
+                               },
+                               {
+                                   "Product_Name":  "White Rice 5% Broken",
+                                   "Total_Batches":  156,
+                                   "Pass_Batches":  128,
+                                   "Pass_Rate_Pct":  82.05,
+                                   "Avg_Moisture_Pct":  13.33,
+                                   "Avg_Broken_Pct":  3.59
+                               },
+                               {
+                                   "Product_Name":  "White Rice 10% Broken",
+                                   "Total_Batches":  77,
+                                   "Pass_Batches":  72,
+                                   "Pass_Rate_Pct":  93.51,
+                                   "Avg_Moisture_Pct":  13.27,
+                                   "Avg_Broken_Pct":  7.4
+                               },
+                               {
+                                   "Product_Name":  "White Rice 15% Broken",
+                                   "Total_Batches":  76,
+                                   "Pass_Batches":  68,
+                                   "Pass_Rate_Pct":  89.47,
+                                   "Avg_Moisture_Pct":  13.3,
+                                   "Avg_Broken_Pct":  11.44
+                               },
+                               {
+                                   "Product_Name":  "100% Broken Rice",
+                                   "Total_Batches":  48,
+                                   "Pass_Batches":  43,
+                                   "Pass_Rate_Pct":  89.58,
+                                   "Avg_Moisture_Pct":  13.3,
+                                   "Avg_Broken_Pct":  90.86
+                               }
+                           ]
+}

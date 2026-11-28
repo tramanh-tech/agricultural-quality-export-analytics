@@ -1,0 +1,24 @@
+﻿{
+    "export_cleaning":  {
+                            "raw_rows":  188,
+                            "invalid_or_missing_rows_dropped":  1,
+                            "duplicates_removed":  1,
+                            "clean_rows":  186,
+                            "price_outlier_flags":  3
+                        },
+    "quality_cleaning":  {
+                             "raw_batches":  480,
+                             "clean_batches":  480,
+                             "pass_batches":  413,
+                             "fail_batches":  67
+                         },
+    "processed_table_row_counts":  {
+                                       "dim_country.csv":  10,
+                                       "dim_product.csv":  5,
+                                       "dim_date.csv":  2192,
+                                       "dim_quality_standard.csv":  5,
+                                       "fact_export.csv":  186,
+                                       "fact_production.csv":  6,
+                                       "fact_quality_inspection.csv":  480
+                                   }
+}

@@ -1,0 +1,137 @@
+// =============================================================================
+// DAX Measures for Agricultural Product Quality & Export Analytics Dashboard
+// Table Names: fact_export, fact_production, fact_quality_inspection,
+//              dim_country, dim_product, dim_date, dim_quality_standard
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// PAGE 1: EXPORT PERFORMANCE
+// -----------------------------------------------------------------------------
+Total Export Volume (MT) =
+SUM(fact_export[Export_Quantity_MT])
+
+Total Export Volume (Million MT) =
+DIVIDE([Total Export Volume (MT)], 1000000, 0)
+
+Total Export Value (USD) =
+SUM(fact_export[Trade_Value_USD])
+
+Total Export Value (Billion USD) =
+DIVIDE([Total Export Value (USD)], 1000000000, 0)
+
+Average Export Price (USD/MT) =
+DIVIDE([Total Export Value (USD)], [Total Export Volume (MT)], 0)
+
+Prev Year Export Volume (MT) =
+CALCULATE(
+    [Total Export Volume (MT)],
+    DATEADD(dim_date[Full_Date], -1, YEAR)
+)
+
+YoY Export Volume Growth (%) =
+VAR PrevVol = [Prev Year Export Volume (MT)]
+RETURN
+IF(
+    NOT ISBLANK(PrevVol) && PrevVol > 0,
+    DIVIDE([Total Export Volume (MT)] - PrevVol, PrevVol, 0),
+    BLANK()
+)
+
+Prev Year Export Value (USD) =
+CALCULATE(
+    [Total Export Value (USD)],
+    DATEADD(dim_date[Full_Date], -1, YEAR)
+)
+
+YoY Export Value Growth (%) =
+VAR PrevVal = [Prev Year Export Value (USD)]
+RETURN
+IF(
+    NOT ISBLANK(PrevVal) && PrevVal > 0,
+    DIVIDE([Total Export Value (USD)] - PrevVal, PrevVal, 0),
+    BLANK()
+)
+
+Market Value Share (%) =
+DIVIDE(
+    [Total Export Value (USD)],
+    CALCULATE([Total Export Value (USD)], ALL(dim_country)),
+    0
+)
+
+Total Paddy Production (Million MT) =
+DIVIDE(SUM(fact_production[Paddy_Production_MT]), 1000000, 0)
+
+Export to Milled Production Ratio (%) =
+DIVIDE(
+    [Total Export Volume (MT)],
+    SUM(fact_production[Milled_Equivalent_MT]),
+    0
+)
+
+// -----------------------------------------------------------------------------
+// PAGE 2: PRODUCT QUALITY MONITORING (SYNTHETIC SAMPLE DATA)
+// -----------------------------------------------------------------------------
+Total Inspected Batches =
+COUNTROWS(fact_quality_inspection)
+
+Total Inspected Tonnage (MT) =
+SUM(fact_quality_inspection[Batch_Weight_MT])
+
+Passed Batches =
+CALCULATE(
+    COUNTROWS(fact_quality_inspection),
+    fact_quality_inspection[Inspection_Result] = "Pass"
+)
+
+Failed Batches =
+CALCULATE(
+    COUNTROWS(fact_quality_inspection),
+    fact_quality_inspection[Inspection_Result] = "Fail"
+)
+
+Quality Pass Rate (%) =
+DIVIDE([Passed Batches], [Total Inspected Batches], 0)
+
+Inspection Failure Rate (%) =
+DIVIDE([Failed Batches], [Total Inspected Batches], 0)
+
+Average Moisture Content (%) =
+AVERAGE(fact_quality_inspection[Moisture_Content_Pct])
+
+Average Broken Rice (%) =
+AVERAGE(fact_quality_inspection[Broken_Grain_Rate_Pct])
+
+Average Foreign Matter (%) =
+AVERAGE(fact_quality_inspection[Foreign_Matter_Rate_Pct])
+
+Excess Moisture Fail Batches =
+CALCULATE(
+    COUNTROWS(fact_quality_inspection),
+    CONTAINSSTRING(fact_quality_inspection[All_Fail_Reasons], "Excess Moisture")
+)
+
+Live Insects Fail Batches =
+CALCULATE(
+    COUNTROWS(fact_quality_inspection),
+    fact_quality_inspection[Live_Insects_Count] > 0
+)
+
+// -----------------------------------------------------------------------------
+// PAGE 3: BUSINESS INSIGHTS & RISK INDICATORS
+// -----------------------------------------------------------------------------
+Top Market Concentration (Top 3 Share %) =
+VAR Top3Markets =
+    TOPN(3, ALL(dim_country[Country_Name]), [Total Export Value (USD)], DESC)
+RETURN
+DIVIDE(
+    CALCULATE([Total Export Value (USD)], KEEPFILTERS(Top3Markets)),
+    CALCULATE([Total Export Value (USD)], ALL(dim_country)),
+    0
+)
+
+Affected Failed Tonnage (MT) =
+CALCULATE(
+    SUM(fact_quality_inspection[Batch_Weight_MT]),
+    fact_quality_inspection[Inspection_Result] = "Fail"
+)

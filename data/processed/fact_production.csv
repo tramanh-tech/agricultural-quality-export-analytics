@@ -1,0 +1,7 @@
+﻿"Production_ID","Year","Country","Harvested_Area_Ha","Yield_Ton_Per_Ha","Calculated_Yield_Ton_Per_Ha","Paddy_Production_MT","Milled_Equivalent_MT","Data_Source","Date_Key"
+"PROD_VN_2019","2019","Viet Nam","7480000","5.814","5.814","43490000","28268500","FAOSTAT / GSO Vietnam (Public Reference)","20190101"
+"PROD_VN_2020","2020","Viet Nam","7260000","5.890","5.89","42760000","27794000","FAOSTAT / GSO Vietnam (Public Reference)","20200101"
+"PROD_VN_2021","2021","Viet Nam","7240000","6.057","6.057","43850000","28502500","FAOSTAT / GSO Vietnam (Public Reference)","20210101"
+"PROD_VN_2022","2022","Viet Nam","7130000","6.025","6.025","42960000","27924000","FAOSTAT / GSO Vietnam (Public Reference)","20220101"
+"PROD_VN_2023","2023","Viet Nam","7119000","6.139","6.139","43700000","28405000","FAOSTAT / GSO Vietnam (Public Reference)","20230101"
+"PROD_VN_2024","2024","Viet Nam","7130000","6.101","6.101","43500000","28275000","GSO Vietnam / MARD (Public Reference)","20240101"

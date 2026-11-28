@@ -1,0 +1,7 @@
+Year,Country,Item,FAO_Item_Code,Harvested_Area_Ha,Yield_Ton_Per_Ha,Paddy_Production_MT,Milled_Equivalent_MT,Data_Source
+2019,Viet Nam,Rice,27,7480000,5.814,43490000,28268500,FAOSTAT / GSO Vietnam (Public Reference)
+2020,Viet Nam,Rice,27,7260000,5.890,42760000,27794000,FAOSTAT / GSO Vietnam (Public Reference)
+2021,Viet Nam,Rice,27,7240000,6.057,43850000,28502500,FAOSTAT / GSO Vietnam (Public Reference)
+2022,Viet Nam,Rice,27,7130000,6.025,42960000,27924000,FAOSTAT / GSO Vietnam (Public Reference)
+2023,Viet Nam,Rice,27,7119000,6.139,43700000,28405000,FAOSTAT / GSO Vietnam (Public Reference)
+2024,Viet Nam,Rice,27,7130000,6.101,43500000,28275000,GSO Vietnam / MARD (Public Reference)

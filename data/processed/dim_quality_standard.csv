@@ -1,0 +1,6 @@
+﻿"Product_ID","Product_Name","HS_Code","Rice_Category","Max_Moisture_Pct","Max_Broken_Pct","Max_Foreign_Matter_Pct","Max_Chalky_Pct","Max_Live_Insects","Standard_Reference"
+"PROD_FRG_05","Fragrant Jasmine Rice (5% Broken)","100630","Fragrant Milled Rice","14.0","5.0","0.10","2.0","0","TCVN 11888:2017 (Grade 5% / Fragrant Simulation)"
+"PROD_WHT_05","White Rice 5% Broken","100630","Long-Grain White Rice","14.0","5.0","0.10","3.0","0","TCVN 11888:2017 (5% Broken Simulation)"
+"PROD_WHT_10","White Rice 10% Broken","100630","Long-Grain White Rice","14.0","10.0","0.20","5.0","0","TCVN 11888:2017 (10% Broken Simulation)"
+"PROD_WHT_15","White Rice 15% Broken","100630","Long-Grain White Rice","14.0","15.0","0.25","7.0","0","TCVN 11888:2017 (15% Broken Simulation)"
+"PROD_BRK_100","100% Broken Rice","100640","Broken Rice","14.5","100.0","0.50","10.0","0","Codex CXS 198-1995 / Commercial Spec Simulation"
